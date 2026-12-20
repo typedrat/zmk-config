@@ -18,7 +18,7 @@
     # All keyboards share one west manifest (config/west.yml), so they fetch
     # the identical Zephyr dependency set and therefore share one deps hash.
     # The `nix run .#update` workflow rewrites this single literal.
-    zephyrDepsHash = "sha256-XyPy8jViJZ/toO+4zo3DAQChXY1aQqUVkSqKr8RcsVI=";
+    zephyrDepsHash = "sha256-w09+6q+lTgNu/kCWg7MMHts6dHE68/yLjY29+0AhZEQ=";
 
     # Define keyboard configurations
     keyboards = {
